@@ -13,7 +13,7 @@ source:
   sha256: e483c63f0be58183033a7d818566eb9eef172ba768bf9cee64db416508794736
 
 build:
-  number: 1
+  number: 2
   skip: win and python_impl == 'pypy'
 
 requirements:
